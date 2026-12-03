@@ -1,0 +1,82 @@
+{
+ "generated_at": "2026-12-03T18:45:42.000Z",
+ "nature": "live-mirror \u2014 regenerated with the feed publisher; judge freshness by generated_at of each source, not fetch time",
+ "overall_ok": true,
+ "vehicles": {
+  "generated_at": "2026-12-03T18:42:26.529Z",
+  "age_sec_at_generation": 196,
+  "count": 297,
+  "by_agency": {
+   "ddot": 138,
+   "qline": 4,
+   "smart": 155
+  },
+  "sources": {
+   "ddot": {
+    "ok": true,
+    "at": "2026-12-03T18:42:26.529Z",
+    "vehicles": 138,
+    "unmatched": 0
+   },
+   "smart": {
+    "ok": true,
+    "at": "2026-12-03T18:42:26.529Z",
+    "vehicles": 155,
+    "unmatched": 48
+   },
+   "qline": {
+    "ok": true,
+    "at": "2026-12-03T18:42:26.529Z",
+    "vehicles": 4,
+    "unmatched": 0
+   }
+  }
+ },
+ "alerts": {
+  "generated_at": "2026-12-03T17:50:23.712Z",
+  "count": 1,
+  "sources": [
+   {
+    "agency": "ddot",
+    "kind": "realtime",
+    "via": "bustime",
+    "fetched_at": "2026-12-03T17:50:23.712Z",
+    "ok": true,
+    "status": "ok",
+    "alerts": 1
+   }
+  ]
+ },
+ "trip_updates": {
+  "generated_at": "2026-12-03T18:25:11.968Z",
+  "count": 0,
+  "sources": {
+   "ddot": {
+    "ok": false,
+    "state": "no-tu-source"
+   },
+   "smart": {
+    "ok": false,
+    "state": "no-tu-source"
+   },
+   "qline": {
+    "ok": false,
+    "state": "no-tu-source"
+   }
+  }
+ },
+ "smart_trip_updates": {
+  "generated_at": "2026-12-03T18:42:26.529Z",
+  "count": 562,
+  "source": {
+   "ok": true,
+   "at": "2026-12-03T18:42:26.529Z",
+   "trips": 562
+  }
+ },
+ "adherence": {
+  "generated_at": "2026-12-03T18:42:26.529Z",
+  "smart_trips": 238,
+  "ddot_missed_stops": 5
+ }
+}
