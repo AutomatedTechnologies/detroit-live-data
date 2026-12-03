@@ -53,7 +53,7 @@ jobs:
         run: |
           set -euo pipefail
           git clone --depth 1 https://github.com/AutomatedTechnologies/detroit-automation-academy-public.git "$RUNNER_TEMP/site"
-          FEED_FILES="vehicles.json alerts.json smart-display.json smart-trip-updates.json trip-updates.json smart-headsigns.json smart-schedule-extract.json ddot-patterns.json adherence.json track-state.json"
+          FEED_FILES="vehicles.json alerts.json smart-display.json smart-trip-updates.json trip-updates.json smart-headsigns.json smart-schedule-extract.json ddot-patterns.json adherence.json track-state.json route-meta.json index.json status.json routes.json stops.json vehicles-ddot.json vehicles-smart.json vehicles-qline.json weather.json publications.json"
           mkdir -p live-data
           # Deletions inside the managed set only: a managed file
           # that vanished at the source vanishes here too.
