@@ -122,10 +122,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           CHAIN_DELAY_SEC: ${{ vars.FEED_MIRROR_DELAY_SEC }}
         run: |
+          # Ignore queued/pending runs older than 30 minutes: a phantom
+          # run stuck pre-queue (48496273013, created 2026-12-10, cancel
+          # returns 409 "not been queued yet") otherwise counts as the
+          # pending slot forever and the chain never dispatches again —
+          # measured 2026-12-15, mirror frozen ~14h on schedule-floor
+          # runs alone. A real pending run is minutes old, never 30+.
           others=$(gh run list --repo "${{ github.repository }}" \
             --workflow feed-mirror.yml --limit 15 \
-            --json databaseId,status \
-            --jq "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status == \"queued\" or .status == \"pending\" or .status == \"waiting\" or .status == \"in_progress\")] | length")
+            --json databaseId,status,createdAt \
+            --jq "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status == \"queued\" or .status == \"pending\" or .status == \"waiting\" or .status == \"in_progress\") | select((.createdAt | fromdateiso8601) > (now - 1800))] | length")
           if [ "${others:-0}" != "0" ]; then
             echo "chain: $others other run(s) active or queued; the queued run chains onward itself"
             exit 0
