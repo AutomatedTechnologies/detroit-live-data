@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-17T15:58:43.000Z",
+ "generated_at": "2026-12-17T16:40:32.000Z",
  "nature": "live-mirror \u2014 regenerated with the feed publisher; judge freshness by generated_at of each source, not fetch time",
  "overall_ok": true,
  "vehicles": {
-  "generated_at": "2026-12-17T15:58:26.162Z",
-  "age_sec_at_generation": 17,
-  "count": 287,
+  "generated_at": "2026-12-17T16:39:55.063Z",
+  "age_sec_at_generation": 37,
+  "count": 285,
   "by_agency": {
-   "ddot": 129,
+   "ddot": 134,
    "qline": 3,
-   "smart": 155
+   "smart": 148
   },
   "sources": {
    "ddot": {
     "ok": true,
-    "at": "2026-12-17T15:58:26.162Z",
-    "vehicles": 129,
+    "at": "2026-12-17T16:39:55.063Z",
+    "vehicles": 134,
     "unmatched": 0
    },
    "smart": {
     "ok": true,
-    "at": "2026-12-17T15:58:26.162Z",
-    "vehicles": 155,
-    "unmatched": 37
+    "at": "2026-12-17T16:39:55.063Z",
+    "vehicles": 148,
+    "unmatched": 30
    },
    "qline": {
     "ok": true,
-    "at": "2026-12-17T15:58:26.162Z",
+    "at": "2026-12-17T16:39:55.063Z",
     "vehicles": 3,
     "unmatched": 0
    }
   }
  },
  "alerts": {
-  "generated_at": "2026-12-17T15:15:58.596Z",
+  "generated_at": "2026-12-17T16:13:07.201Z",
   "count": 1,
   "sources": [
    {
     "agency": "ddot",
     "kind": "realtime",
     "via": "bustime",
-    "fetched_at": "2026-12-17T15:15:58.596Z",
+    "fetched_at": "2026-12-17T16:13:07.201Z",
     "ok": true,
     "status": "ok",
     "alerts": 1
@@ -48,7 +48,7 @@
   ]
  },
  "trip_updates": {
-  "generated_at": "2026-12-17T15:46:05.826Z",
+  "generated_at": "2026-12-17T16:16:05.765Z",
   "count": 0,
   "sources": {
    "ddot": {
@@ -66,17 +66,17 @@
   }
  },
  "smart_trip_updates": {
-  "generated_at": "2026-12-17T15:58:26.162Z",
-  "count": 451,
+  "generated_at": "2026-12-17T16:39:55.063Z",
+  "count": 533,
   "source": {
    "ok": true,
-   "at": "2026-12-17T15:58:26.162Z",
-   "trips": 451
+   "at": "2026-12-17T16:39:55.063Z",
+   "trips": 533
   }
  },
  "adherence": {
-  "generated_at": "2026-12-17T15:58:26.162Z",
-  "smart_trips": 236,
-  "ddot_missed_stops": 1
+  "generated_at": "2026-12-17T16:39:55.063Z",
+  "smart_trips": 229,
+  "ddot_missed_stops": 2
  }
 }
